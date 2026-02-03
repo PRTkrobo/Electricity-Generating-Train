@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Electricity Generating Train | 3D Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>⚡ Electricity Generating Train</h1>
+    <p>3D regenerative energy harvesting system</p>
+</header>
+
+<section class="controls">
+    <label>Train Speed (km/h)</label>
+    <input type="range" id="speed" min="0" max="300" value="60">
+    <p>Speed: <span id="speedValue">60</span> km/h</p>
+    <p>Generated Power: <span id="powerValue">0</span> kW</p>
+
+    <button id="viewBtn">Switch to Inside View</button>
+</section>
+
+<section class="model">
+    <div id="train3d"></div>
+</section>
+
+<footer>
+    <p>© 2026 | Sustainable Railway Energy Project</p>
+</footer>
+
+<!-- THREE.JS -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/examples/js/controls/OrbitControls.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
+``
